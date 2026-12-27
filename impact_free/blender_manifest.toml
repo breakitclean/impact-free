@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "impact_free"
+version = "0.9.3"
+name = "Impact Free"
+tagline = "Break objects where they get hit"
+maintainer = "Break It Clean"
+type = "add-on"
+tags = ["Physics", "Object"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Break It Clean"]
+
