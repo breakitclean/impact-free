@@ -1,0 +1,31 @@
+name: Something does not break right
+description: Wrong break, error message or crash
+body:
+  - type: input
+    id: blender
+    attributes:
+      label: Blender version
+      placeholder: "5.2.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows, macOS, Linux]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Impact Free version
+      placeholder: "0.9.3"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do, and what happened?
+      description: Paste the message Blender shows, if there is one. Drag a small zipped .blend here if you can.
+    validations:
+      required: true

@@ -1,0 +1,16 @@
+name: I tried it
+description: Tell me it worked, or how it went on your system
+body:
+  - type: input
+    id: blender
+    attributes:
+      label: Blender version and system
+      placeholder: "5.2.2, Linux"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you break? How did it go?
+    validations:
+      required: true
